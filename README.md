@@ -1,41 +1,30 @@
-# API-REST-con-Node.js-y-Express
+# learning-apirest_node_express
 
-Este proyecto es una API desarrollada con Node.js y Express, la API responde en formato JSON y sirve como práctica básica de creación de rutas, manejo de métodos HTTP y uso de middleware.
+Proyecto de aprendizaje para practicar la creación de una API REST básica con Node.js y Express.
 
-Materiales necesarios para ejecutar el programa:
+## Categoría
 
-  -Node.js
-  
-  -npm 
-  
-  -Visual studio Code
-  
-  -THUNDER CLIENT para este caso
-  
-Dependencias utilizadas:
+`learning-` — práctica técnica para aprender backend y APIs.
 
-  -express
+## Tecnologías
 
-Ejecución del proyecto:
-1. Clonar el repositorio -> git clone https://github.com/Sofifdz/API-REST-con-Node.js-y-Express.git
-2. Abrir  terminal dentro de la carpeta del proyecto en visual studio code
-3. Ejecutar:
-   
-    -npm install
-   
-    -node index.js
-4. Una vez ejecutados los comandos, se mostrará en consola: SERVIDOR CORRIENDO EXITOSAMENTE EN: http://localhost:3000
-5. Abriremos thunder client para poder utilizar los endpoints:
-   
-   -GET /saludo: Devuelve un mensaje de saludo con un texto, autor y la fecha del sistema
-   
-   -GET /user: Devuelve la lista completa de usuarios almacenados en memoria
-   
-   -POST /user: Agrega un nuevo usuario
-   
-   -PUT /user/:id : Actualiza los datos de un usuario identificado por su id
-   
-   -DELETE /user/:id :Elimina un usuario según el id proporcionado
+- Node.js
+- Express
+- JavaScript
+- NPM
 
+## Descripción
 
+API sencilla que responde en formato JSON y permite practicar rutas, métodos HTTP, middleware y pruebas de endpoints.
 
+## Objetivos
+
+- Entender la estructura básica de una API REST.
+- Practicar métodos HTTP.
+- Manejar rutas con Express.
+- Probar endpoints con clientes HTTP.
+- Organizar un proyecto backend pequeño.
+
+## Estado
+
+Proyecto de práctica. Puede usarse como base para agregar validaciones, persistencia, autenticación o estructura por controladores.
